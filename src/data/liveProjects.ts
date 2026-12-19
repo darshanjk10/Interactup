@@ -1,0 +1,88 @@
+import { LiveProjectTrack } from "@/types/interactup";
+
+export const LIVE_PROJECT_TRACKS: LiveProjectTrack[] = [
+  {
+    id: "mystery-audit",
+    title: "Mystery Audit",
+    status: "Past Live Project",
+    category: "Audits",
+    shortDesc: "Pan-India store, branch & customer experience audits",
+    fullDesc:
+      "On-ground customer experience evaluations, branch service-quality checks, and compliance reporting executed seamlessly across multiple Indian cities by trained student & campus observers.",
+    cities: ["Delhi NCR", "Mumbai", "Bengaluru", "Pune", "Kolkata", "Tier-2/3 Hubs"],
+    slaHours: "48–72 hrs per city cluster",
+    deliverableFormat: "Geo-tagged Evidence + Compliance Scorecard",
+    vettingRule: "Multi-stage observer briefing & blind cross-verification",
+    cohortSize: "15–120 vetted campus observers",
+  },
+  {
+    id: "fixed-asset-audit",
+    title: "Fixed Asset Audit",
+    status: "Past Live Project",
+    category: "Audits",
+    shortDesc: "Physical asset verification, tagging & location reconciliation",
+    fullDesc:
+      "Structured physical verification of corporate, retail, and institutional fixed assets including barcode/asset tagging, condition grading, and location-to-ledger reconciliation.",
+    cities: ["Delhi NCR", "Mumbai", "Bengaluru", "Hyderabad", "Chennai", "Tier-2/3 Hubs"],
+    slaHours: "5–10 business days",
+    deliverableFormat: "Reconciled Asset Register + Exception Log",
+    vettingRule: "Commerce, Finance & Engineering cohort leads",
+    cohortSize: "10–60 trained field auditors",
+  },
+  {
+    id: "stock-audit",
+    title: "Stock Audit",
+    status: "Past Live Project",
+    category: "Audits",
+    shortDesc: "Warehouse & retail physical inventory verification",
+    fullDesc:
+      "End-to-end physical inventory counting, variance flagging, expiry/damage checks, and SKU-level stock verification across warehouses, dark stores, and retail outlets.",
+    cities: ["Delhi NCR", "Mumbai", "Bengaluru", "Pune", "Jaipur", "Tier-2/3 Hubs"],
+    slaHours: "72 hrs post-count sign-off",
+    deliverableFormat: "SKU Variance Sheet + Sign-Off Dossier",
+    vettingRule: "Dual-counter reconciliation with supervisor sign-off",
+    cohortSize: "12–80 field associates",
+  },
+  {
+    id: "market-youth-research",
+    title: "Pan-India Market & Youth Research",
+    status: "Pan-India Track",
+    category: "Research",
+    shortDesc: "Primary field surveys, retail checks & youth consumer insights",
+    fullDesc:
+      "Primary qualitative and quantitative field surveys, competitor shelf checks, and deep Gen-Z / student consumer insight sprints across 45+ Indian campuses and urban hubs.",
+    cities: ["45+ Campus Cities", "Delhi NCR", "Bengaluru", "Mumbai", "Pune", "Kolkata"],
+    slaHours: "7–14 days end-to-end synthesis",
+    deliverableFormat: "Raw Survey Dataset + Executive Insights Deck",
+    vettingRule: "Stratified sampling across academic streams",
+    cohortSize: "25–200 student researchers",
+  },
+  {
+    id: "campus-activation",
+    title: "Campus Activation & Youth Awareness",
+    status: "Pan-India Track",
+    category: "Activation",
+    shortDesc: "45+ campus outreach, product launches & brand awareness drives",
+    fullDesc:
+      "High-energy on-campus product launches, experiential booths, youth awareness drives, and peer ambassador campaigns coordinated through official InteractUp College Chapters.",
+    cities: ["45+ Premier Campuses", "Delhi NCR", "Bengaluru", "Mumbai", "Tier-2/3 Hubs"],
+    slaHours: "10 days campaign mobilization",
+    deliverableFormat: "Footfall Telemetry + Photo/Reel Proof Pack",
+    vettingRule: "Chapter President & National Core oversight",
+    cohortSize: "45+ Campus Chapter teams",
+  },
+  {
+    id: "corporate-collaborations",
+    title: "Corporate Collaborations & Competitions",
+    status: "Pan-India Track",
+    category: "Activation",
+    shortDesc: "Custom corporate collaborations, case leagues & managed competitions",
+    fullDesc:
+      "End-to-end design and execution of branded national case leagues, hiring challenges, and youth problem-solving competitions bridging CXOs with multidisciplinary talent.",
+    cities: ["Pan-India Online", "Delhi NCR", "Bengaluru", "Mumbai", "Global"],
+    slaHours: "14–21 days full tournament cycle",
+    deliverableFormat: "Top-Tier Shortlist + Evaluation Rubric Matrix",
+    vettingRule: "Jury-calibrated scoring with corporate leaders",
+    cohortSize: "200–1,000+ competing builders",
+  },
+];

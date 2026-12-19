@@ -1,0 +1,241 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-whiteout: #ffffff;
+  --color-haze: #f5f5f5;
+  --color-ink: #1b1b1b;
+  --color-black-void: #000000;
+  --color-twilight-blue: #426188;
+  --color-signal-blue: #2b7fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body {
+  background-color: transparent;
+  color: #ffffff;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(43, 127, 255, 0.25);
+  color: #ffffff;
+}
+
+@keyframes skyDriftSlow {
+  0% {
+    transform: scale(1.06) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.1) translate3d(-1.2%, -0.9%, 0);
+  }
+  100% {
+    transform: scale(1.06) translate3d(0%, 0%, 0);
+  }
+}
+
+@keyframes marqueeLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-sky-drift {
+  animation: skyDriftSlow 32s ease-in-out infinite;
+}
+
+.animate-marquee-air {
+  animation: marqueeLeft 26s linear infinite;
+}
+
+.animate-marquee-air:hover {
+  animation-play-state: paused;
+}
+
+@layer components {
+  /* Control Compressed — poster-scale uppercase display (proper breathing room!) */
+  .font-compressed-air {
+    font-family: "Anton", system-ui, sans-serif;
+    font-weight: 400;
+    line-height: 1.05;
+    text-transform: uppercase;
+    letter-spacing: 0.015em;
+  }
+
+  /* Control Cursive — single italic emphasis word inside headlines */
+  .font-cursive-air {
+    font-family: "Caveat", cursive;
+    font-weight: 500;
+    font-style: italic;
+    display: inline-block;
+    padding-left: 0.06em;
+    padding-right: 0.16em;
+    line-height: 0.95;
+  }
+
+  .font-mono-air {
+    font-family: "Inter", system-ui, sans-serif;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.08em;
+  }
+
+  .air-sky-canvas,
+  .air-sky-soft {
+    background: transparent;
+  }
+
+  /* Flat Air Haze Island Card — 12px radius, zero shadow */
+  .haze-island {
+    background-color: #f5f5f5;
+    color: #1b1b1b;
+    border-radius: 12px;
+    border: 1px solid rgba(27, 27, 27, 0.08);
+    transition:
+      border-color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+      background-color 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .haze-island:hover {
+    border-color: rgba(27, 27, 27, 0.24);
+    background-color: #ffffff;
+  }
+
+  /* Ghost Button — 8px radius, 1px solid white */
+  .btn-ghost-air {
+    background: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition:
+      transform 0.26s cubic-bezier(0.16, 1, 0.3, 1),
+      background-color 0.22s ease,
+      color 0.22s ease,
+      border-color 0.22s ease;
+  }
+
+  .btn-ghost-air:hover {
+    background: rgba(255, 255, 255, 0.12);
+    transform: translateY(-1px);
+  }
+
+  .btn-ghost-air:active {
+    transform: translateY(0px) scale(0.99);
+  }
+
+  /* Haze Button — 8px radius, flat #f5f5f5 fill, #1b1b1b border */
+  .btn-haze-air {
+    background: #f5f5f5;
+    border: 1px solid #1b1b1b;
+    color: #1b1b1b;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition:
+      transform 0.26s cubic-bezier(0.16, 1, 0.3, 1),
+      background-color 0.22s ease,
+      color 0.22s ease,
+      border-color 0.22s ease;
+  }
+
+  .btn-haze-air:hover {
+    background: #ffffff;
+    transform: translateY(-1px);
+  }
+
+  .btn-haze-air:active {
+    transform: translateY(0px) scale(0.99);
+  }
+
+  /* Signal Blue Underline Link ONLY */
+  .link-signal-air {
+    color: #2b7fff;
+    border-bottom: 1.5px solid #2b7fff;
+    padding: 2px 2px;
+    font-weight: 500;
+    transition:
+      opacity 0.2s ease,
+      transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .link-signal-air:hover {
+    opacity: 0.78;
+    transform: translateY(-1px);
+  }
+}
+
+/* Tactile hover & focus transitions on ALL form inputs and placeholders */
+input,
+select,
+textarea {
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  transition:
+    border-color 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(27, 27, 27, 0.45);
+  transition: color 0.24s ease;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+  border-color: #1b1b1b;
+  background-color: #ffffff;
+}
+
+input:hover::placeholder,
+textarea:hover::placeholder {
+  color: rgba(27, 27, 27, 0.72);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #000000;
+  background-color: #ffffff;
+  transform: translateY(-1px);
+}
+
+input:focus::placeholder,
+textarea:focus::placeholder {
+  color: rgba(27, 27, 27, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-sky-drift,
+  .animate-marquee-air {
+    animation: none;
+  }
+}
